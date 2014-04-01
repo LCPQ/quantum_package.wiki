@@ -6,6 +6,18 @@ Requirements
 
 Optional : Cython
 
-These requirements will be automatically downloaded and installed when you run `make` in the main directory.
+Installation
+-------------
+
+Setup the environment::
+
+  $ ./setup_environment.sh
+
+This will automatically download and compile the requirements. A configuration file named *sci.rc* will be created. To finish the installation, source this file in your shell::
+
+  $ source sci.rc
+
+And you can also do it in your *.bashrc* file.
+
 
 
