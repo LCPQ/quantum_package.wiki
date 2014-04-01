@@ -1,0 +1,11 @@
+Requirements
+------------
+
+* IRPF90 : http://irpf90.ups-tlse.fr
+* EZFIO : http://ezfio.sourceforge.net
+
+Optional : Cython
+
+These requirements will be automatically downloaded and installed when you run `make` in the main directory.
+
+
