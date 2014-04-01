@@ -13,11 +13,13 @@ Setup the environment::
 
   $ ./setup_environment.sh
 
-This will automatically download and compile the requirements. A configuration file named *sci.rc* will be created. To finish the installation, source this file in your shell::
+This will automatically download and compile the requirements. A configuration file named ``sci.rc`` will be created.
+
+To finish the installation, source this file in your shell::
 
   $ source sci.rc
 
-And you can also do it in your *.bashrc* file.
+And you can also source it inside your *.bashrc* file.
 
 
 
