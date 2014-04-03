@@ -17,7 +17,7 @@ This will automatically download and compile the requirements. A configuration f
 
 To finish the installation, source this file in your shell::
 
-  $ source sci.rc
+  $ source quantum_package.rc
 
 And you can also source it inside your *.bashrc* file.
 
