@@ -4,6 +4,7 @@ Requirements
 * Python > 2.6 : http://www.python.org
 * IRPF90 : http://irpf90.ups-tlse.fr
 * EZFIO : http://ezfio.sourceforge.net
+* Intel Fortran compiler (with MKL library)
 
 Optional : Cython
 
