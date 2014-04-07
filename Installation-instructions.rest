@@ -1,6 +1,7 @@
 Requirements
 ------------
 
+* Python > 2.6 : http://www.python.org
 * IRPF90 : http://irpf90.ups-tlse.fr
 * EZFIO : http://ezfio.sourceforge.net
 
@@ -11,9 +12,9 @@ Installation
 
 Setup the environment::
 
-  $ ./setup_environment.sh
+  $ make
 
-This will automatically download and compile the requirements. A configuration file named ``sci.rc`` will be created.
+This will automatically download and compile the requirements. A configuration file named ``quantum_package.rc`` will be created.
 
 To finish the installation, source this file in your shell::
 
