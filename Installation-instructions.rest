@@ -3,8 +3,11 @@ Requirements
 
 * Python > 2.6 : http://www.python.org
 * IRPF90 : http://irpf90.ups-tlse.fr
-* EZFIO : http://ezfio.sourceforge.net
+* EZFIO : http://github.com/scemama/EZFIO
 * Intel Fortran compiler (with MKL library)
+* Ocaml with Opam : https://raw.github.com/hcarty/ocamlbrew/master/ocamlbrew-install
+* m4 : http://www.gnu.org/software/m4/
+* curl : http://curl.haxx.se/
 
 Optional : Cython
 
@@ -22,6 +25,5 @@ To finish the installation, source this file in your shell::
   $ source quantum_package.rc
 
 And you can also source it inside your *.bashrc* file.
-
 
 
