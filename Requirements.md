@@ -1,3 +1,4 @@
+* Python > 2.6 : http://www.python.org
 * IRPF90 : http://irpf90.ups-tlse.fr
 * EZFIO : http://github.com/scemama/EZFIO
 * Intel Fortran compiler (with MKL library)
