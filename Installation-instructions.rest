@@ -5,25 +5,31 @@ Requirements
 * IRPF90 : http://irpf90.ups-tlse.fr
 * EZFIO : http://github.com/scemama/EZFIO
 * Intel Fortran compiler (with MKL library)
+* GNU make : http://www.gnu.org/software/make
 * Ocaml with Opam : https://raw.github.com/hcarty/ocamlbrew/master/ocamlbrew-install
 * m4 : http://www.gnu.org/software/m4/
 * curl : http://curl.haxx.se/
-
-Optional : Cython
 
 Installation
 -------------
 
 Setup the environment::
 
-  $ make
+    make
 
 This will automatically download and compile the requirements. A configuration file named ``quantum_package.rc`` will be created.
 
 To finish the installation, source this file in your shell::
 
-  $ source quantum_package.rc
+    source quantum_package.rc
 
-And you can also source it inside your *.bashrc* file.
+And you can also source it inside your `.bashrc` file.
+
+
+By default, the Ocaml compiler will be installed in ``$HOME/ocamlbrew``. To install it somewhere else, set the ``$OCAMLBREW_BASE`` environment variable to the required destination, for example::
+
+    export OCAMLBREW_BASE=/usr/local/ocamlbrew
+
+For more info about the Ocaml installation, check the ocamlbrew website : https://github.com/hcarty/ocamlbrew
 
 
