@@ -1,15 +1,12 @@
 Setup the environment::
 
-    make
+    ./setup_environment.sh
 
 This will automatically download and compile the requirements. 
 
-By default, the Ocaml compiler will be installed in ``$HOME/ocamlbrew``. To install it somewhere else, set the ``$OCAMLBREW_BASE`` environment variable to the required destination, for example::
-
-    export OCAMLBREW_BASE=/usr/local/ocamlbrew
-
-For more info about the Ocaml installation, check the ocamlbrew website : https://github.com/hcarty/ocamlbrew
-
+By default, the Ocaml compiler will be installed in ``$HOME/.opam``. 
+For more info about the Ocaml installation, check the Opam website :
+https://opam.ocaml.org/doc/Install.html
 
 A configuration file named ``quantum_package.rc`` will be created.
 To finish the installation, source this file in your shell::
@@ -22,11 +19,12 @@ If you use a C-shell, you will have to translate the ``.bashrc`` file into
 C-shell syntax and source it in your shell.
 
 Finally, create the ``Makefile.config`` file from the ``Makefile.config.example``.
-Note that the ``popcnt`` instruction accelerates *a lot* the programs, to the
+Note that the ``popcnt`` instruction accelerates *a lot* the programs, so the
 SSE4.2, AVX or AVX2 instruction sets should be enabled if possible.
 
 If you encounter an error saying that your Fortran compiler can't produce
-executables, it means that the built the program using an instruction set
+executables, it means that the program was built using an instruction set
 not supported by the current processor. In that case, use the ``-ax`` option
-of the Intel Fortran compiler instead of the ``-x`` option.
+of the Intel Fortran compiler instead of the ``-x`` option, or the
+``-march=native`` option of gfortran.
 

@@ -20,7 +20,6 @@
 
     make
 
-
 6) Start a `tsocks` ssh tunnel::
 
     ssh -fN -D 10000 user@external-server.com
@@ -30,8 +29,8 @@
     export LD_PRELOAD="${PWD}/libtsocks.so.1.8"
 
 8) Create a custom curl command to set the tsocks option: open a file named
-   ``curl``, which is accessible from your ``PATH`` environment variable before the
-   real ``curl`` command, and fill this file with::
+   ``curl``, which is accessible from your ``PATH`` environment variable before
+   the real ``curl`` command, and fill this file with::
 
     #!/bin/bash
     /usr/bin/curl --socks5 127.0.0.1:10000 $@
