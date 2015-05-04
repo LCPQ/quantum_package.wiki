@@ -9,3 +9,4 @@
 * curl : http://curl.haxx.se/
 * EMSL_Basis_Set_Exchange_Local : https://github.com/TApplencourt/EMSL_Basis_Set_Exchange_Local
 * Zlib : http://zlib.net
+* GNU patch : http://savannah.gnu.org/projects/patch
