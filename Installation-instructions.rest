@@ -28,3 +28,7 @@ not supported by the current processor. In that case, use the ``-ax`` option
 of the Intel Fortran compiler instead of the ``-x`` option, or the
 ``-march=native`` option of gfortran.
 
+Finally, build the binary files ::
+
+    make build
+
