@@ -64,7 +64,7 @@ Then, edit the ``hcn.ezfio`` directory to modify the options of the selected Ful
 
 This will open a temporary file enabling the modification of the EZFIO directory. Search for the `Selected Full-CI` section, and set the ``n_det_max_fci`` option to 10000::
 
-  n_det_max_fci = 10000
+  n_det_max = 10000
 
 De-activate the calculation of the PT2-energy::
 
