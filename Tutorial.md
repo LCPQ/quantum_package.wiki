@@ -105,13 +105,13 @@ De-activate the calculation of the PT2-energy::
 ```
 And run the Full-CI calculation::
 ```
-  qp_run full_ci hcn.ezfio
+  qp_run full_ci hcn_large.ezfio
 ```
 The expected variationnel energy is -93.16819314.
 
 From the current wave function, we can generate the corresponding natural orbitals::
 ```
-  qp_run save_natorb hcn.ezfio
+  qp_run save_natorb hcn_large.ezfio
 ```
 Re-activate the calculation of the PT2-energy using qp_edit::
 ```
