@@ -48,8 +48,9 @@ You can see a review of the EZFIO file & all the option available for all the bi
 #Run the SCF and Full-CI calculations
 
 First, create the canonical MOs by running an SCF calculation::
-
+```
   qp_run SCF hcn.ezfio
+```
 
 The expected SCF energy is -92.8832967.
 
