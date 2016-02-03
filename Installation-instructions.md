@@ -1,4 +1,4 @@
-## 1) Setup the environment::
+## 1) Setup the environment
 
 `$ ./configure <config_file> (--production | --development)`
 
