@@ -1,6 +1,14 @@
 Welcome to the quantum_package wiki!
 
+For users:
+
 * [[Requirements]]
 * [[Installation instructions]]
 * [[Installation behind a firewall]]
 * [[Tutorial]]
+
+
+For programmers:
+
+* [[Parallelism]]
+
