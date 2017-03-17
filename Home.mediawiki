@@ -11,4 +11,5 @@ For users:
 For programmers:
 
 * [[Parallelism]]
+* [[Integrals_storage]]
 
