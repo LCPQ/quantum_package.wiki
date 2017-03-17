@@ -14,6 +14,14 @@ We do not use binary search trees because:
 2. It makes lots of jumps among memory pages before the data is found
 
 So we decided to implement our own key/value data structure well adapted to our problem.
+This is implemented in the `Utils/map_module.f90` file.
+
+We would like to re-implement this data-structure in C as an open-source independent
+library, so that it could be easily used in many other programs and other
+languages than Fortran. Also, with a library one has the freedom to add some intrinsics
+for a better use of the hardware.
+
+
 
 
 The Hash function
@@ -56,7 +64,7 @@ contains mainly a pointer to an array of values and a pointer to an array of
 keys, and a flag to know if the data is sorted by increasing keys.
 
 The `cache_map` keys are stored on signed 16-bits integers, so the value of the
-key will not exceed 32768. This guarantees un upper bound on the total number
+key will not exceed 32768. This guarantees an upper bound on the total number
 of values of the `cache_map`, and the largest possible size of the keys array
 will be 64kiB. Most of the time, it is expected to fit in the L1 cache.
 
@@ -97,17 +105,18 @@ value may be lower than a threshold so in that case the entry is removed from
 the `cache_map` (`cache_map_shrink`).
 
 
-Parallelism
------------
+Thread safety
+-------------
 
 When the atomic integrals are written, they are not likely to access
 simultaneously the same `cache_map`.  So the `cache_map`s are filled and sorted
-in parallel with almost no overhead. When all the data has been added, all the
+concurrently with almost no overhead. When all the data has been added, all the
 `cache_map`s are sorted concurrently.
 
 During the 4-index transformation, the molecular integrals need to be
 frequently updated. Using this data structure, it is possible to modify the
-elements in parallel since each `cache_map` has its own lock which is acquired
+elements in a parallel section each `cache_map` has its own lock which is acquired
 when the `cache_map` is modified.
+
 
 
