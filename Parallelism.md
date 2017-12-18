@@ -1,7 +1,4 @@
-================
-Task parallelism
-================
-
+# Task parallelism
 
 A task scheduler is implemented in OCaml and runs in the `qp_run` program.
 The IRPF90 programs communicate with this scheduler to fetch new tasks to do.
