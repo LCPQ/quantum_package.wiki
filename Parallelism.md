@@ -12,7 +12,7 @@ the running program.
 
 The typical scheme is the following:
 
-1. The program (IRPF90) asks `qp_run` to create a new queue for a state of the calculation
+1. The program (Fortran) asks `qp_run` to create a new queue for a state of the calculation
 
 2. The program adds multiple tasks to do to the queue
 
@@ -105,3 +105,9 @@ Now, the main thread can send an `End_job` message to the scheduler to inform
 it that the parallel task is done.
 
 
+MPI layer
+---------
+
+The ZeroMQ slave can be an MPI program. In that case, MPI is used to broadcast large arrays such
+as the wave function, and the input data which are read only by the MPI master. But the communication
+between the ZeroMQ slave and the ZeroMQ master is still done via ZeroMQ.
